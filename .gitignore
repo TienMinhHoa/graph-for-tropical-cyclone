@@ -1,0 +1,8 @@
+csv/
+data/
+label_distribution_by_month/
+time_statistic/
+*.csv
+*.out
+__pycache__/
+*.log
